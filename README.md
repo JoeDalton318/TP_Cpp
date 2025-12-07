@@ -1,6 +1,8 @@
 # TP C++ - Travaux Pratiques Personnels
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+[![Standard](https://img.shields.io/badge/C++-11%20or%20later-blue.svg)](https://en.cppreference.com/)
 
 ## 📚 Description
 
